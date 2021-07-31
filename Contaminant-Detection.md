@@ -14,14 +14,14 @@ Major variables are-
 * Temperature
 * Sensor Skews
 
-## Project WaterMon: 
+## Project Contaminant Detection: 
 Fix challenges for effective utilisation of Water Test Kits. The method is designed using easily available components and an analytics framework to be crowd-sourced. It can be handled by groups such as school students, communities enabling them to be stakeholders in environmental management.
 
 ## Solution Overview:
 * IoT Model: Automated Water Testing device is built with a microcontroller, sensor components to function with the readily available manual Water Testing Kits. The device is connected to the cloud for reports and data correlation.
 * ML-based Analytical method: To estimate drinking-water quality, co-relate data from different sources to generate insights for actions.
 
-# Our Solution
+# Solution
 ## Enclosure Design
 
 ![](https://static.wixstatic.com/media/c1b87b_379d1d9663394862b9631efba3bf673a~mv2.jpeg/v1/fill/w_460,h_614,al_c,lg_1,q_80/Image%2012-01-20%20at%2011_12%20AM.webp)
