@@ -47,15 +47,15 @@ low power, flexible operation at 5V.
 5. A framework to learn, to test water community water bodies, contribute to improving community water sources.
 
 ## Device design:  
-·    Built with easily available low cost components.
-·    Create enclosure for colour sensor to minimise environmental factors.
-·    Work without internet to provide results locally and store data for future upload to cloud.
-·    Interface to enable results monitoring, calibration for each test.
+* Built with easily available low cost components.
+* Create enclosure for colour sensor to minimise environmental factors.
+* Work without internet to provide results locally and store data for future upload to cloud.
+* Interface to enable results monitoring, calibration for each test.
 
-Device Features:
-·    Microcontroller
-·    Colour Sensor to detect colour change in the ampoule.
-·    Heating pad to maintain temperature.
-·    Enclosure with, Borosil beaker.
-·    UI to configure, calibrate
+## Device Features:
+* Microcontroller
+* Colour Sensor to detect colour change in the ampoule.
+* Heating pad to maintain temperature.
+* Enclosure with, Borosil beaker.
+* UI to configure, calibrate
 
