@@ -9,3 +9,15 @@ environmental management.
 ## Solution Overview:
 * IoT Model: Automated Water Testing device is built with a microcontroller, sensor components to function with the readily available manual Water Testing Kits. The device is connected to the cloud for reports and data correlation.
 * ML-based Analytical method: To estimate drinking-water quality, co-relate data from different sources to generate insights for actions.
+
+## Challeneges
+
+Water bacteria detection test is expected to be carried out in "sterile and aseptic" conditions. Failure to meet these may result in a false-positive result. The ready to use H2S Water Test Kits consist of glass ampoule filled in a nitrogen atmosphere which is sealed and sterilised. The requirement is for a sterile environment with the required media for detecting bacteria in water economically is satisfied by the ampoule. Hence used it as it is.
+
+The automation of the interpretation of results and creating a favourable environment for
+effective detection is the focus of the Project.
+
+Major variables are-
+* Lighting Conditions
+* Temperature
+* Sensor Skews
