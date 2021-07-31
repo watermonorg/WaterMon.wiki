@@ -10,3 +10,9 @@ Solution Overview:
 2. ML pipeline trains on the IMU sensor readings during the flow and in no flow scenario and generates the coefficients required to classify the flow, no flow scenario
 3. Node-RED Dashboard uses these coefficients to classify the flow status based on real-time sensor data.
 
+Procedure:
+1. Mount ESP-32 microcontroller with 6-Axis IMU on the pipe firmly with 3M Attachment tape at appropriate position to capture the water flow vibrations.
+
+
+
+2. Refer https://developer.ibm.com/tutorials/iot-mobile-phone-iot-device-bluemix-apps-trs/ for cloud configuration 
